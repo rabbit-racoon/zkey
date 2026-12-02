@@ -1,0 +1,11 @@
+[package]
+name = "serial-com"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+# 阶段 5：serial-com 依赖两个纯逻辑 crate + serialport（Windows 绑定底层）。
+# 依赖方向：serial-com 不被任何纯 crate 反向依赖（无环）。
+serial-protocol = { workspace = true }
+state-machine   = { workspace = true }
+serialport      = { workspace = true }

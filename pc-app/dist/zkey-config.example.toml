@@ -1,0 +1,41 @@
+# ZKey 配置示例（pc-remote 0.1.0）
+#
+# 默认路径：%APPDATA%\ZKey\config.toml
+# 首次启动若文件不存在会自动生成本模板；也可用 --config <path> 指定别处。
+#
+# 规则：
+#   * 所有字段可省略，缺字段用代码默认值。
+#   * TOML 语法错 / 字段类型错 → 整体回退默认并打印 [WARN][CFG]，**不覆盖坏文件**。
+#   * 值越界 → 钳位到合法值并打印 [WARN][CFG]（不是启动失败）。
+#   * 优先级：命令行 > 本文件 > 代码默认。
+#   * 程序内改档/改自启会「全量规范化重写」本文件（临时文件 + 原子改名）；
+#     手写注释不会逐字保留，但会由程序自带的标准注释模板替换。
+#
+# 本文件仅是示例，程序不会读取它；请复制/改名到上面的默认路径后生效。
+
+[serial]
+vid                     = 0x303A   # Espressif；仅按 VID/PID 枚举，不用手填 COM 号
+pid                     = 0x1001   # ESP32-C3 USB Serial/JTAG；0 = 不校验 PID
+baud                    = 460800   # USB CDC 实际忽略，保持与烧录一致
+heartbeat_interval_ms   = 2000     # PING 周期
+heartbeat_timeout_ms    = 4000     # 必须 > interval，否则回退 2000/4000
+max_retries             = 5        # 连续打开失败上限
+retry_delay_ms          = 800      # 线性退避基值
+
+[input]
+suppress                = true     # 捕获态屏蔽 PC 自身输入；--no-suppress 命令行优先
+move_scale_permille     = 1000     # 鼠标速度 500/750/1000/1500/2000，托盘改档会写回
+wheel_divisor           = 120      # WHEEL_DELTA；必须 > 0（为 0 会钳回 120，防除零）
+forward_gui             = false    # Win 键默认不转发
+forward_lock            = true     # Caps/Num/Scroll 转发
+enable_consumer         = false    # 固件未实现媒体键；加载时强制回退 false + WARN
+
+[hotkeys]
+capture                 = "Alt+Shift+Z"   # 接管设备热键；托盘「热键设置」弹窗改键会写回本文件
+release                 = "Alt+Shift+Q"   # 释放设备热键
+
+[app]
+autostart               = false    # HKCU Run 项，默认关；托盘菜单可切换
+log_level               = "info"   # error|warn|info|debug|trace（默认 info，控制台分级）
+log_file                = ""     # 空 = 仅控制台；非空 = 全量写文件 + 10MiB 轮转 x3
+                                  # 8.11：双击启动（无控制台）时，空值会自动落 %APPDATA%\ZKey\zkey.log

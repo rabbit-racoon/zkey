@@ -1,0 +1,43 @@
+# Cargo workspace 根 —— 阶段 0.6
+# 聚合 pc-app 下全部 crate。
+# 依赖方向：pc-remote -> 所有子 crate；
+# 纯逻辑 crate(serial-protocol / hid-translator / state-machine) 不依赖任何 Windows API，
+# 可在 Linux/macOS 上 cargo test，CI 友好。
+[workspace]
+resolver = "2"
+members = [
+    "serial-protocol",
+    "hid-translator",
+    "state-machine",
+    "serial-com",
+    "input-hook",
+    "hotkey",
+    "tray",
+    "pc-remote",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+
+[workspace.dependencies]
+# 阶段 5/6 再引入：windows / serialport / tray-icon / global-hotkey
+# 届时在此统一锁版本，各 crate 用 `dep.workspace = true` 引用。
+serial-protocol = { path = "serial-protocol" }
+state-machine   = { path = "state-machine" }
+hid-translator  = { path = "hid-translator" }
+hotkey         = { path = "hotkey" }
+input-hook      = { path = "input-hook" }
+serial-com      = { path = "serial-com" }
+tray            = { path = "tray" }
+# 阶段 5 统一锁版本；后续升版需回归 5.2/5.6（serialport 是 Windows 绑定底层）。
+serialport      = "4.7"
+# 阶段 6 统一锁版本（windows crate 版本迭代快、feature 阈值变化大；升版需回归 6.3/6.4/6.5）。
+windows         = "0.58"
+# 阶段 7 统一锁版本（tray-icon 迭代快、菜单/事件模型变动频繁；升版需回归 7.3 全部手动路径）。
+# 2026-10-28 锁定时 crates.io 最新稳定为 0.26.1。
+tray-icon       = "0.26"
+# 阶段 8.3：配置落盘。只给 pc-remote 用（纯逻辑 crate / tray / input-hook 一律不引）。
+# Cargo.lock 中已有 serde 1.0.229 / toml 0.8.2（经 windows 构建依赖间接引入），此处显式锁版本。
+serde           = { version = "1", features = ["derive"] }
+toml            = "0.8"

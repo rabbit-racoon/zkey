@@ -1,0 +1,33 @@
+# 本地工作记忆 / 会话数据
+.workbuddy/
+
+# Rust 构建产物
+pc-app/target/
+
+# ESP-IDF 构建产物与本地配置
+firmware/**/build/
+firmware/**/managed_components/
+firmware/**/sdkconfig
+
+# 日志与临时文件
+*.log
+firmware/cap_raw.txt
+firmware/test_trigger.txt
+pc-app/run83_cfg/
+
+# 旧交付目录（保留在磁盘，但不入库）
+pc-app/pc-bt-remote-alpha/
+
+# 二进制交付物：建议走 GitHub Releases，不进源码仓库
+*.exe
+*.bin
+*.zip
+*.cer
+*.pem
+*.pfx
+*.p12
+*.key
+
+# 系统文件
+Thumbs.db
+.DS_Store

@@ -1,0 +1,11 @@
+[package]
+name = "state-machine"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+# 阶段 4（4.1）：仅依赖 serial-protocol；
+# 零 Windows 依赖，保证跨平台 cargo test（plan §5.1 / §5.3）。
+# 注：本 crate 当前契约不引用 serial-protocol 类型，但按 phase4 §4.1 契约保留该依赖，
+# 后续 4.6/4.7 及阶段 7 编排层兑现 SendReleaseAll 会用到。
+serial-protocol = { path = "../serial-protocol" }

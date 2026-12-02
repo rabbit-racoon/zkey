@@ -1,0 +1,2 @@
+385d95e6bee327713da532c0de6f39b61bff52d39402325c2db90d3399a9e25a *zkey-0.1.0-alpha-win-x64.zip
+96c2b7ce857b0ce101be7fe0b44d8eb606a8aaa380aa38500b844289eea74fa3 *zkey-0.1.0-alpha-esp32c3.zip

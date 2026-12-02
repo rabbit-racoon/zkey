@@ -1,0 +1,14 @@
+[package]
+name = "hid-translator"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+# 阶段 4（4.1）：仅依赖 serial-protocol（协议单一事实来源）；
+# 零 Windows 依赖，保证 Linux/macOS 可 cargo test（plan §5.1 / §5.3）。
+serial-protocol = { path = "../serial-protocol" }
+
+# 开发期集成测试依赖：仅 `tests/` 下使用，不污染正式依赖方向（4.1 边界约定）。
+# 4.8 联合会话级测试同时依赖两个纯逻辑 crate + serial-protocol。
+[dev-dependencies]
+state-machine = { path = "../state-machine" }

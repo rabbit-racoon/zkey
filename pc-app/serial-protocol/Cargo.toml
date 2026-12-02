@@ -1,0 +1,8 @@
+[package]
+name = "serial-protocol"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+# 阶段 0：不引入任何依赖，保证空骨架可编译。
+# 实现计划：阶段 3

@@ -1,0 +1,38 @@
+@echo off
+REM ---------------------------------------------------------------------------
+REM Manual ESP-IDF environment for the hid_keyboard project (stage 1+).
+REM Mirrors firmware\idf-env-manual.bat but cd's into hid_keyboard instead of blink.
+REM See idf-env-manual.bat header for WHY export.bat cannot be used on this machine.
+REM
+REM Usage:
+REM   firmware\idf-env-hid.bat set-target esp32c3
+REM   firmware\idf-env-hid.bat build
+REM   firmware\idf-env-hid.bat menuconfig
+REM   firmware\idf-env-hid.bat -p COM3 monitor
+REM
+REM Flashing must use --no-stub (native USB Serial/JTAG on Windows usbser.sys):
+REM   C:\Users\rachuawei\.espressif\python_env\idf6.1_py3.11_env\Scripts\python.exe -m esptool ^
+REM     --chip esp32c3 -p COM3 -b 460800 --no-stub --before default-reset --after hard-reset ^
+REM     write-flash --flash-mode dio --flash-freq 80m --flash-size 4MB ^
+REM     0x0      build\bootloader\bootloader.bin ^
+REM     0x8000   build\partition_table\partition-table.bin ^
+REM     0x10000  build\hid_keyboard.bin
+REM ---------------------------------------------------------------------------
+
+set MSYSTEM=
+
+set "IDF_PATH=C:\esp\v6.1\esp-idf"
+set "ESP_IDF_VERSION=6.1.0"
+set "IDF_TOOLS_PATH=C:\Users\rachuawei\.espressif"
+set "IDF_PYTHON_ENV_PATH=C:\Users\rachuawei\.espressif\python_env\idf6.1_py3.11_env"
+set "ESP_ROM_ELFS_DIR=C:\Users\rachuawei\.espressif\tools\esp-rom-elfs\20241011"
+set "OPENOCD_SCRIPTS=C:\Users\rachuawei\.espressif\tools\openocd-esp32\v0.12.0-esp32-20260703\openocd-esp32\share\openocd\scripts"
+
+set "T=C:\Users\rachuawei\.espressif\tools"
+set "PATH=%T%\cmake\4.0.3\bin;%T%\ninja\1.12.1;%T%\riscv32-esp-elf\esp-15.2.0_20251204\riscv32-esp-elf\bin;%T%\ccache\4.12.1\ccache-4.12.1-windows-x86_64;%T%\dfu-util\0.11\dfu-util-0.11-win64;%T%\openocd-esp32\v0.12.0-esp32-20260703\openocd-esp32\bin;%T%\idf-exe\1.0.3;%IDF_PYTHON_ENV_PATH%\Scripts;C:\Espressif\tools\python;%PATH%"
+
+set "PY=%IDF_PYTHON_ENV_PATH%\Scripts\python.exe"
+
+cd /d "%~dp0\hid_keyboard"
+
+%PY% "%IDF_PATH%\tools\idf.py" %*

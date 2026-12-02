@@ -1,0 +1,32 @@
+[package]
+name = "pc-remote"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+# 阶段 7.4：pc-remote 是唯一可依赖全部子 crate 的汇聚者（plan §5.1）。
+serial-protocol = { workspace = true }
+hid-translator  = { workspace = true }
+state-machine   = { workspace = true }
+serial-com      = { workspace = true }
+input-hook      = { workspace = true }
+hotkey          = { workspace = true }
+tray            = { workspace = true }
+# 8.3：config.rs 纯逻辑解析（不碰 Windows API，跨平台可测）。
+serde           = { workspace = true }
+toml            = { workspace = true }
+# 7.7：热键线程的自定义消息泵（GetMessageW / PostThreadMessageW / GetCurrentThreadId）。
+# 复用 workspace 锁定的 0.58，特性与 input-hook / hotkey 对齐，避免 windows 多版本重编。
+windows         = { workspace = true, features = [
+  "Win32_Foundation",
+  "Win32_UI_WindowsAndMessaging",
+  "Win32_System_Threading",
+  "Win32_System_ProcessStatus",
+  # 8.11：GUI 子系统下复用父控制台 / 检测 stdout 句柄（无控制台时自动落文件日志）。
+  "Win32_System_Console",
+  # 8.3：开机自启只写 HKCU\...\Run（无需管理员）。
+  "Win32_System_Registry",
+  # A5：采键弹窗的 HBRUSH/COLOR_WINDOW（窗口类背景）与 GetModuleHandleW（注册窗口类）。
+  "Win32_Graphics_Gdi",
+  "Win32_System_LibraryLoader",
+] }

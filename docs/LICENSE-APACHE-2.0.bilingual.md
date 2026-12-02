@@ -1,0 +1,198 @@
+# Apache License 2.0 中英对照（左右分栏）
+
+> ⚠️ **法律声明｜请务必先读**
+> 
+> - **左栏**是 Apache 软件基金会发布的**英文原文**，唯一具有法律效力的授权文本。
+> - **右栏**是开放原子开源基金会「源译识」发布的**中文参考译本**，**非官方译本、不具法律约束力**；ASF 不审阅、不背书任何译本。
+> - 中英文理解不一致时，**一律以英文原文为准**。重新分发时**必须继续附带英文版 LICENSE**（§4(a)）。
+> - 本文件**不是 LICENSE**，仅用于阅读理解；仓库/交付包中的授权文本必须是 `LICENSE` 里的英文原文。
+> - 源文件头请使用英文样板或 `SPDX-License-Identifier: Apache-2.0`，**不要使用中文模板**。
+
+| 栏目 | 来源 | 性质 |
+| --- | --- | --- |
+| 左栏 · 英文原文 | `https://www.apache.org/licenses/LICENSE-2.0.txt`（本地副本：`docs/LICENSE-APACHE-2.0.txt`，202 行 / 11,358 B） | 官方权威文本，逐字引用 |
+| 右栏 · 中文译本 | 开放原子开源基金会「源译识-许可证译文系列」<br>`https://openatom.cn/law/translation/apache-2.0` | 社区供稿 + 专家审议，按 **CC0** 开放；译本自述「不构成对许可证原文的替代文本或唯一译本」 |
+
+**排版说明**：左栏按官方文本的 33 个段落逐段拆分，段落内的硬换行折叠为一个空格（字词未改动）；附录 boilerplate 模板保留原有换行以便复制。右栏保留译本原有换行，用 `<br>` 呈现。Markdown 两列表格在 GitHub / Gitee 网页端即渲染为左右分栏，在纯文本编辑器中显示为两列。表格仅为分栏，不含任何授权条款的增删改。
+
+## 目录
+
+- [版头与条款标题 / Header](#sec0)
+- [1. Definitions · 定义](#sec1)
+- [2. Grant of Copyright License · 版权许可的授予](#sec2)
+- [3. Grant of Patent License · 专利许可的授予](#sec3)
+- [4. Redistribution · 再分发](#sec4)
+- [5. Submission of Contributions · 贡献的提交](#sec5)
+- [6. Trademarks · 商标](#sec6)
+- [7. Disclaimer of Warranty · 无保证声明](#sec7)
+- [8. Limitation of Liability · 责任限制](#sec8)
+- [9. Accepting Warranty or Additional Liability · 接受保证或附加责任](#sec9)
+- [END OF TERMS AND CONDITIONS · 条款和条件结束](#sec-end)
+- [APPENDIX · 附件：如何将 Apache 许可证应用到你的作品中](#sec-appendix)
+- [译本来源、授权与致谢](#sec-credits)
+- [文本核对说明](#sec-check)
+
+<a id="sec0"></a>
+
+### 版头与条款标题 / Header
+
+| 英文原文 English（权威文本） | 中文参考译本 Chinese（非官方） |
+| :--- | :--- |
+| Apache License<br>Version 2.0, January 2004<br>http://www.apache.org/licenses/ | Apache 许可证，第 2.0 版（译本未逐行译出 January 2004 与官网地址） |
+| TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION | 使用、复制和分发的条款和条件 |
+
+<a id="sec1"></a>
+
+### 1. Definitions · 定义
+
+| 英文原文 English（权威文本） | 中文参考译本 Chinese（非官方） |
+| :--- | :--- |
+| 1. Definitions. | 1. 定义 |
+| "License" shall mean the terms and conditions for use, reproduction, and distribution as defined by Sections 1 through 9 of this document. | "本许可证" 系指本文档第 1 节至第 9 节所定义的使用、复制和分发的条款和条件。 |
+| "Licensor" shall mean the copyright owner or entity authorized by the copyright owner that is granting the License. | "许可方" 系指授予本许可证的版权所有者或经其授权的实体。 |
+| "Legal Entity" shall mean the union of the acting entity and all other entities that control, are controlled by, or are under common control with that entity. For the purposes of this definition, "control" means (i) the power, direct or indirect, to cause the direction or management of such entity, whether by contract or otherwise, or (ii) ownership of fifty percent (50%) or more of the outstanding shares, or (iii) beneficial ownership of such entity. | "法人实体" 系指行为实体及其他控制该实体、受该实体控制或与该实体在共同控制之下的实体的集合。就本条定义而言，"控制" 指 (i) 直接或间接地指导或管理该实体的权力，不论通过合同或其他形式；或 (ii) 拥有百分之五十（50%）或以上流通股的所有权；或 (iii) 拥有该实体的受益所有权。 |
+| "You" (or "Your") shall mean an individual or Legal Entity exercising permissions granted by this License. | "你"（或 "你的"）系指行使本许可证所授予的许可的个人或法人实体。 |
+| "Source" form shall mean the preferred form for making modifications, including but not limited to software source code, documentation source, and configuration files. | "源码" 形式系指进行修改的首选形式，包括但不限于软件源代码、源文档和配置文件。 |
+| "Object" form shall mean any form resulting from mechanical transformation or translation of a Source form, including but not limited to compiled object code, generated documentation, and conversions to other media types. | "目标码" 形式系指对源码形式进行机器转换或翻译而产生的任何形式，包括但不限于已编译的目标代码、生成的文档和转换的其他媒体类型。 |
+| "Work" shall mean the work of authorship, whether in Source or Object form, made available under the License, as indicated by a copyright notice that is included in or attached to the work (an example is provided in the Appendix below). | "本作品" 系指在本许可证下无论以源码形式或目标码形式提供的原创作品，如作品中所包含或附加的版权声明所述（示例请见下文附件）。 |
+| "Derivative Works" shall mean any work, whether in Source or Object form, that is based on (or derived from) the Work and for which the editorial revisions, annotations, elaborations, or other modifications represent, as a whole, an original work of authorship. For the purposes of this License, Derivative Works shall not include works that remain separable from, or merely link (or bind by name) to the interfaces of, the Work and Derivative Works thereof. | "衍生作品" 系指基于（或衍生于）本作品的任何作品，无论是源码形式或目标码形式，且对本作品的编辑修订、注释、阐述或其他修改在整体上属于原创作品。就本许可证而言，衍生作品不包括与本作品及其衍生作品仍保持分离或仅通过接口连接（或以名称绑定）的作品。 |
+| "Contribution" shall mean any work of authorship, including the original version of the Work and any modifications or additions to that Work or Derivative Works thereof, that is intentionally submitted to Licensor for inclusion in the Work by the copyright owner or by an individual or Legal Entity authorized to submit on behalf of the copyright owner. For the purposes of this definition, "submitted" means any form of electronic, verbal, or written communication sent to the Licensor or its representatives, including but not limited to communication on electronic mailing lists, source code control systems, and issue tracking systems that are managed by, or on behalf of, the Licensor for the purpose of discussing and improving the Work, but excluding communication that is conspicuously marked or otherwise designated in writing by the copyright owner as "Not a Contribution." | "贡献" 系指由版权所有者或由经其授权的个人或法人实体有意提交给许可方以纳入本作品的任何原创作品，包括本作品的原始版本和对本作品的任何修改或增补或其衍生作品。就本条定义而言，"提交" 系指发送给许可方或其代表的任何电子、口头或书面形式的通信内容，包括但不限于为供讨论和改进本作品目的，发送到许可方管理的、或代表许可方的电子邮件列表、源代码控制系统和发布跟踪系统的通信内容，但不包括版权所有者明确标注或以其他方式书面指定为 "非贡献"的通信内容。 |
+| "Contributor" shall mean Licensor and any individual or Legal Entity on behalf of whom a Contribution has been received by Licensor and subsequently incorporated within the Work. | "贡献者" 是指许可方，以及其 "贡献"已被许可方接收且许可方代表其将贡献合并入本作品中的任何个人或法人实体。 |
+
+<a id="sec2"></a>
+
+### 2. Grant of Copyright License · 版权许可的授予
+
+| 英文原文 English（权威文本） | 中文参考译本 Chinese（非官方） |
+| :--- | :--- |
+| 2. Grant of Copyright License. | 2. 版权许可的授予 |
+| Subject to the terms and conditions of this License, each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare Derivative Works of, publicly display, publicly perform, sublicense, and distribute the Work and such Derivative Works in Source or Object form. | 受限于本许可证的条款和条件，每个贡献者特此授予你永久的、全球性的、非排他的、免交易费的、免许可费的、不可撤销的版权许可，以复制、制作衍生作品、公开展示、公开表演、分许可和分发本作品及其衍生作品，不论以源码还是目标码形式。 |
+
+<a id="sec3"></a>
+
+### 3. Grant of Patent License · 专利许可的授予
+
+| 英文原文 English（权威文本） | 中文参考译本 Chinese（非官方） |
+| :--- | :--- |
+| 3. Grant of Patent License. | 3. 专利许可的授予 |
+| Subject to the terms and conditions of this License, each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable (except as stated in this section) patent license to make, have made, use, offer to sell, sell, import, and otherwise transfer the Work, where such license applies only to those patent claims licensable by such Contributor that are necessarily infringed by their Contribution(s) alone or by combination of their Contribution(s) with the Work to which such Contribution(s) was submitted. If You institute patent litigation against any entity (including a cross-claim or counterclaim in a lawsuit) alleging that the Work or a Contribution incorporated within the Work constitutes direct or contributory patent infringement, then any patent licenses granted to You under this License for that Work shall terminate as of the date such litigation is filed. | 受限于本许可证的条款和条件，每个贡献者特此授予你永久的、全球性的、非排他的、免交易费的、免许可费的、不可撤销的（按本节规定的除外）专利许可，以制造、委托制造、使用、许诺销售、销售、进口及以其他方式转移本作品，该许可仅及于贡献者有权许可且由其贡献本身或由其贡献与其提交时所针对的本作品形成的组合所必然侵犯的专利权利要求。如果你对任何实体提起专利诉讼（包括在诉讼中提起交叉诉讼或反诉），主张本作品或纳入本作品的贡献构成专利的直接侵权或帮助侵权，则在本许可证下授予你的任何专利许可自该诉讼提起之日起终止。 |
+
+<a id="sec4"></a>
+
+### 4. Redistribution · 再分发
+
+| 英文原文 English（权威文本） | 中文参考译本 Chinese（非官方） |
+| :--- | :--- |
+| 4. Redistribution. | 4. 再分发 |
+| You may reproduce and distribute copies of the Work or Derivative Works thereof in any medium, with or without modifications, and in Source or Object form, provided that You meet the following conditions: | 你可在任何介质上复制和分发本作品或其衍生作品的副本，无论是否经过修改，无论以源码形式或目标形式，只要你满足以下条件： |
+| (a) You must give any other recipients of the Work or Derivative Works a copy of this License; and | 你必须向本作品或衍生作品的任何其他接收者提供本许可证的副本；且 |
+| (b) You must cause any modified files to carry prominent notices stating that You changed the files; and | 你必须使任何修改后的文件都附上显著的声明，说明你修改了该文件；且 |
+| (c) You must retain, in the Source form of any Derivative Works that You distribute, all copyright, patent, trademark, and attribution notices from the Source form of the Work, excluding those notices that do not pertain to any part of the Derivative Works; and | 你必须在你分发的任何衍生作品的源码形式中，保留来自本作品源码形式的所有版权、专利、商标和权属声明，但与该衍生作品任何部分无关的声明除外；以及 |
+| (d) If the Work includes a "NOTICE" text file as part of its distribution, then any Derivative Works that You distribute must include a readable copy of the attribution notices contained within such NOTICE file, excluding those notices that do not pertain to any part of the Derivative Works, in at least one of the following places: within a NOTICE text file distributed as part of the Derivative Works; within the Source form or documentation, if provided along with the Derivative Works; or, within a display generated by the Derivative Works, if and wherever such third-party notices normally appear. The contents of the NOTICE file are for informational purposes only and do not modify the License. You may add Your own attribution notices within Derivative Works that You distribute, alongside or as an addendum to the NOTICE text from the Work, provided that such additional attribution notices cannot be construed as modifying the License. | 如果本作品分发时包含 "NOTICE" 文本文件，则你分发的任何衍生作品必须至少在下述一处位置包含本文件中的署名声明的可读副本，但与该衍生作品任何部分无关的声明除外：在作为衍生作品一部分的 NOTICE 文本文件中；在与衍生作品一并提供的源码形式或文档中；或在衍生作品生成的显示界面中通常展示第三方声明的任何位置（如有）。NOTICE 文件中的内容仅为提供信息，并不修改本许可证。你可以在你分发的衍生作品中添加你自己的权属声明，与本作品的 NOTICE 文本并列或作为其附件，只要该添加的权属声明不被解释为修改本许可证。 |
+| You may add Your own copyright statement to Your modifications and may provide additional or different license terms and conditions for use, reproduction, or distribution of Your modifications, or for any such Derivative Works as a whole, provided Your use, reproduction, and distribution of the Work otherwise complies with the conditions stated in this License. | 你可以对你修改的部分添加你自己的版权声明，并可以就你修改的部分或任何衍生作品整体提供额外或不同的许可条款和条件以供使用、复制或分发，只要你使用、复制和分发本作品的做法符合本许可证规定的条件。 |
+
+<a id="sec5"></a>
+
+### 5. Submission of Contributions · 贡献的提交
+
+| 英文原文 English（权威文本） | 中文参考译本 Chinese（非官方） |
+| :--- | :--- |
+| 5. Submission of Contributions. | 5. 贡献的提交 |
+| Unless You explicitly state otherwise, any Contribution intentionally submitted for inclusion in the Work by You to the Licensor shall be under the terms and conditions of this License, without any additional terms or conditions. Notwithstanding the above, nothing herein shall supersede or modify the terms of any separate license agreement you may have executed with Licensor regarding such Contributions. | 除非另有明确说明，你有意向许可方提交且为了纳入本作品的任何贡献，均受本许可证的条款和条件约束，而不带有任何附加条款或条件。尽管有上述规定，本许可证中任何内容，均不会取代或修改你就该贡献可能与许可方另行签署的许可协议的条款。 |
+
+<a id="sec6"></a>
+
+### 6. Trademarks · 商标
+
+| 英文原文 English（权威文本） | 中文参考译本 Chinese（非官方） |
+| :--- | :--- |
+| 6. Trademarks. | 6. 商标 |
+| This License does not grant permission to use the trade names, trademarks, service marks, or product names of the Licensor, except as required for reasonable and customary use in describing the origin of the Work and reproducing the content of the NOTICE file. | 本许可证不授予使用许可方的商号、商标、服务标志或产品名称的许可，但在描述本作品来源及复制 NOTICE 文件内容时因合理和习惯用法需要的除外。 |
+
+<a id="sec7"></a>
+
+### 7. Disclaimer of Warranty · 无保证声明
+
+| 英文原文 English（权威文本） | 中文参考译本 Chinese（非官方） |
+| :--- | :--- |
+| 7. Disclaimer of Warranty. | 7. 无保证声明 |
+| Unless required by applicable law or agreed to in writing, Licensor provides the Work (and each Contributor provides its Contributions) on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied, including, without limitation, any warranties or conditions of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A PARTICULAR PURPOSE. You are solely responsible for determining the appropriateness of using or redistributing the Work and assume any risks associated with Your exercise of permissions under this License. | 除非所适用法律要求或经书面同意，许可方就本作品（及每个贡献者就其贡献）是 "按原样" 提供，没有任何明示或默示的保证或条件，包括但不限于关于所有权、不侵权、适销性或特定目的适用性的任何保证或条件。你自行负责确认使用或再分发本作品的适当性，并承担与你行使本许可证下所授许可相关的任何风险。 |
+
+<a id="sec8"></a>
+
+### 8. Limitation of Liability · 责任限制
+
+| 英文原文 English（权威文本） | 中文参考译本 Chinese（非官方） |
+| :--- | :--- |
+| 8. Limitation of Liability. | 8. 责任限制 |
+| In no event and under no legal theory, whether in tort (including negligence), contract, or otherwise, unless required by applicable law (such as deliberate and grossly negligent acts) or agreed to in writing, shall any Contributor be liable to You for damages, including any direct, indirect, special, incidental, or consequential damages of any character arising as a result of this License or out of the use or inability to use the Work (including but not limited to damages for loss of goodwill, work stoppage, computer failure or malfunction, or any and all other commercial damages or losses), even if such Contributor has been advised of the possibility of such damages. | 在任何情况和任何法律理论下，无论在侵权（包括过失）、合同或其他方面，除非所适用法律要求（如故意或严重过失行为）或经书面同意，任何贡献者均不对你的损失承担责任，包括因本许可证或因使用或无法使用本作品而导致的任何直接的、间接的、特殊的、偶然的或继发性的损失（包括但不限于商誉损失、停工、计算机失灵或故障，或任何其他商业损害或损失），即便该贡献者曾被告知存在该等损失的可能性。 |
+
+<a id="sec9"></a>
+
+### 9. Accepting Warranty or Additional Liability · 接受保证或附加责任
+
+| 英文原文 English（权威文本） | 中文参考译本 Chinese（非官方） |
+| :--- | :--- |
+| 9. Accepting Warranty or Additional Liability. | 9. 接受保证或附加责任 |
+| While redistributing the Work or Derivative Works thereof, You may choose to offer, and charge a fee for, acceptance of support, warranty, indemnity, or other liability obligations and/or rights consistent with this License. However, in accepting such obligations, You may act only on Your own behalf and on Your sole responsibility, not on behalf of any other Contributor, and only if You agree to indemnify, defend, and hold each Contributor harmless for any liability incurred by, or claims asserted against, such Contributor by reason of your accepting any such warranty or additional liability. | 在再分发本作品或其衍生作品时，你可以选择接受支持、保证、赔偿或其他符合本许可证的责任义务和 / 或权利，并为之收取费用。然而，在接受该义务时，你只能代表你自己行事且责任完全由你承担，不得代表任何其他贡献者，且在其他贡献者因你接受此类保证或附加责任而产生赔偿责任或主张时，你必须同意赔偿、辩护并使该贡献者免受该损害。 |
+
+<a id="sec-end"></a>
+
+### END OF TERMS AND CONDITIONS · 条款和条件结束
+
+| 英文原文 English（权威文本） | 中文参考译本 Chinese（非官方） |
+| :--- | :--- |
+| END OF TERMS AND CONDITIONS | 条款和条件结束 |
+
+<a id="sec-appendix"></a>
+
+### APPENDIX · 附件：如何将 Apache 许可证应用到你的作品中
+
+| 英文原文 English（权威文本） | 中文参考译本 Chinese（非官方） |
+| :--- | :--- |
+| APPENDIX: How to apply the Apache License to your work. | 附件：如何将 Apache 许可证应用到你的作品中 |
+| （官方英文原文无此句；此句为译本补充） | 在你作品中包含 Apache 许可证的副本，通常在名为 "LICENSE" 的文件中，并考虑在你作品中包含一个引用该许可证的 "NOTICE" 文件。 |
+| To apply the Apache License to your work, attach the following boilerplate notice, with the fields enclosed by brackets "[]" replaced with your own identifying information. (Don't include the brackets!)  The text should be enclosed in the appropriate comment syntax for the file format. We also recommend that a file or class name and description of purpose be included on the same "printed page" as the copyright notice for easier identification within third-party archives. | 要将 Apache 许可证应用于你的作品，请附上下述声明模板，并将由括号 "[]"包围的字段替换为你自己的标识信息。（不要包含方括号！）该文本应纳入文件格式适合的注释语法中。我们还建议将文件名或类名和目的描述与版权声明放在同一 "打印页面"上，以便于在第三方档案中识别。 |
+| Copyright [yyyy] [name of copyright owner] | 版权所有 [yyyy] [版权所有者名称] |
+| Licensed under the Apache License, Version 2.0 (the "License");<br>you may not use this file except in compliance with the License.<br>You may obtain a copy of the License at | 根据 Apache 许可证第 2.0 版（"本许可证"）许可；<br>除非符合本许可证的规定，否则你不得使用此文件。<br>你可以在此获取本许可证的副本： |
+| http://www.apache.org/licenses/LICENSE-2.0 | http://www.apache.org/licenses/LICENSE-2.0 |
+| Unless required by applicable law or agreed to in writing, software<br>distributed under the License is distributed on an "AS IS" BASIS,<br>WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.<br>See the License for the specific language governing permissions and<br>limitations under the License. | 除非所适用法律要求或经书面同意，在本许可证下分发的软件是"按原样"分发的，<br>没有任何形式的担保或条件，不论明示或默示。<br>请查阅本许可证了解有关本许可证下许可和限制的具体要求。 |
+
+<a id="sec-credits"></a>
+
+## 译本来源、授权与致谢
+
+- **原文**：Apache Software Foundation，<https://www.apache.org/licenses/LICENSE-2.0>。ASF 官方 FAQ 明确：「The ASF does not endorse or approve any translation of the Apache License. Only the English-language text is authoritative.」自行翻译的译本「only for the convenience of understanding, and is not legally binding」。参见 <https://www.apache.org/foundation/license-faq.html>。
+- **译本**：开放原子开源基金会「源译识-许可证译文系列」Apache License 2.0 中文译文，<https://openatom.cn/law/translation/apache-2.0>；公示页 <https://www.openatom.org/journalism/detail/tyJ6YJUmX0GH>。
+- **译本授权**：CC0。可自由复制、使用、传播或修改；但自行修改后**不得继续以「源译识-许可证译文」名义发布/宣传**。本文件为按段落重排的对照版，属于二次整理，未以「源译识-许可证译文」名义发布。
+- **致谢**（据译本页「重要声明」）：社区供稿 王荷舒、郭雪雯、张苏兵、郭晧；评审专家 卫剑钒、沈芬、宋雷、王荷舒；定稿前向 ASF 邮件组咨询。译本疑义可联系 `fosslegal@openatom.org`。
+- **本文件附加声明**：左右分栏的对齐、节标题、脚注与免责声明由本项目添加，与译本发布方无关；本文件不主张对 Apache License 2.0 原文或译本的任何权利。
+
+<a id="sec-check"></a>
+
+## 文本核对说明
+
+生成时对本文件左栏英文与译本页面的英文对照段落做了 31 对逐段比对（忽略空白与列表编号格式），其中 27 对完全一致、4 对存在细微异文，用于确认段落对齐正确。**注意：左栏直接使用 apache.org 官方文本，而非页面上的英文副本**，因此译本页面的排版差异不会进入本文件。
+
+已识别并处理的结构差异：
+
+1. **版头**：官方原文有 `Apache License` / `Version 2.0, January 2004` / `http://www.apache.org/licenses/` 三行，译本只给出标题「Apache 许可证，第 2.0 版」，未逐行译出日期与官网地址 —— 已在右栏注明。
+2. **节标题与首段**：官方文本中第 2–9 节的标题与首段同属一个段落，译本将其拆为标题行 + 正文行 —— 本文件按官方段落切开后分别对齐。
+3. **附录多出一句**：译本含「在你作品中包含 Apache 许可证的副本……」一句，**官方英文原文没有对应句子** —— 左栏已明确标注为译本补充，不作为原文。
+4. **附录标题**：官方为 `APPENDIX: How to apply the Apache License to your work.`（带句点），译本页面英文副本无句点 —— 以官方为准。
+5. **列表编号**：官方第 4 节条件使用 `(a)`…`(d)`，译本页面英文副本使用 `a.`…`d.` —— 以官方为准。
+6. **boilerplate 模板**：中文译本把英文模板的 5 行末段合并为 3 行，且把许可证 URL 作为独立一行 —— 本文件在右栏保留译本分行，左右并非逐行对应，但内容对应。
+7. **译本页面英文副本的 4 处异文**：对照时还发现译本页面上附带的英文段落与官方原文有细微差别（左栏一律以官方为准）：
+
+   | 位置 | 官方原文（本文件左栏） | 译本页面英文副本 |
+   | --- | --- | --- |
+   | §1 "Object" | `translation of a Source form` | `translation of the Source form` |
+   | §1 "Contribution" | `"Not a Contribution."`（句号在引号内） | `"Not a Contribution".` |
+   | §7 Disclaimer of Warranty | `either express or implied` | `express or implied` |
+   | §4(d) | `third-party notices` | `third party notices` |
+
+   这些异文不影响中文译文的理解，但再次说明：**引用授权条款时必须以左栏官方英文原文为准**，不要从译本页面的英文副本复制。
+
+---
+
+*本文件为 zkey 项目的阅读辅助材料。许可证方案尚未最终确定；如仓库最终采用其他许可证，本文件仅作为 Apache-2.0 资料保留，不作为项目授权文本。*

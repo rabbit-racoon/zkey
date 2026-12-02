@@ -1,0 +1,16 @@
+[package]
+name = "hotkey"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+# 阶段 6：hotkey 只依赖纯逻辑 crate（state-machine）+ windows，不依赖 serial-com
+# （写出/状态兑现由上层 harness / 阶段 7 注入，见 docs/phase6.md 附 2 红线 2）。
+state-machine  = { path = "../state-machine" }
+# A1：热键 spec 的 VK 常量取自这里（纯逻辑 crate，零 Windows 依赖，不破红线）。
+hid-translator = { path = "../hid-translator" }
+windows       = { workspace = true, features = [
+  "Win32_Foundation",
+  "Win32_UI_Input_KeyboardAndMouse",
+  "Win32_UI_WindowsAndMessaging",
+] }

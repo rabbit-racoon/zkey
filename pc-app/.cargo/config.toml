@@ -1,0 +1,11 @@
+# 8.6：MSVC 目标静态链接 C 运行库（消除对 VC++ 2015-2022 Redistributable 的依赖）。
+#
+# 8.5 实测：默认 release 的 PE 导入表含 VCRUNTIME140.dll + 6 个 api-ms-win-crt-*，
+# 即「动态 CRT」；干净机器首次运行可能报「找不到 VCRUNTIME140.dll」。
+# 本配置让任何 `cargo build/test/clippy` 都使用同一套 flag，保证 8.7 签名前后的
+# exe 是同一构建配置（改本文件会触发全量重编，签名必须重做）。
+#
+# 仅对 x86_64-pc-windows-msvc 生效；其它目标不受影响。
+
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]

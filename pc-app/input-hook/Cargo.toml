@@ -1,0 +1,33 @@
+[package]
+name = "input-hook"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+# 阶段 6：input-hook 只依赖纯逻辑 crate（hid-translator / state-machine）+ windows，
+# 绝不依赖 serial-com——写出帧经 HookSink 回调交给上层（见 docs/phase6.md 附 2 红线 2）。
+hid-translator = { workspace = true }
+state-machine  = { path = "../state-machine" }
+# 阶段 8 鼠标修复：新增 Win32_UI_Input（Raw Input：GetRawInputData / RegisterRawInputDevices）、
+# Win32_Devices_HumanInterfaceDevice（HID_USAGE_GENERIC_MOUSE）、
+# Win32_System_LibraryLoader（GetModuleHandleW，用于创建 Raw Input 宿主窗口）。
+windows        = { workspace = true, features = [
+  "Win32_Foundation",
+  "Win32_UI_Input_KeyboardAndMouse",
+  "Win32_UI_WindowsAndMessaging",
+  "Win32_System_Threading",
+  "Win32_UI_Input",
+  "Win32_Devices_HumanInterfaceDevice",
+  "Win32_System_LibraryLoader",
+  # WNDCLASSW / RegisterClassW（创建 Raw Input 宿主窗口）gated behind 此特性。
+  "Win32_Graphics_Gdi",
+] }
+
+# dev-dependencies 仅用于 examples/ 手动 harness（阶段 6.4/6.5/6.7）。
+# ⚠️ 红线：serial-com 只出现在 dev-dependencies（上层注入点），绝不进 [dependencies]
+# —— 保持 input-hook 的编译产物/生产依赖图不含 serial-com（见 docs/phase6.md 附 2 红线 2）。
+[dev-dependencies]
+serial-com      = { workspace = true }
+serial-protocol = { workspace = true }
+# 阶段 6.7 联合 harness 需要 hotkey（K/Q 全局热键双保险）；仅 dev-deps，绝不进 [dependencies]（红线）。
+hotkey          = { workspace = true }

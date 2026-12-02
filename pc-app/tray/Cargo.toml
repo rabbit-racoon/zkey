@@ -1,0 +1,19 @@
+[package]
+name = "tray"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+# 阶段 7.1/7.3：引入托盘依赖。依赖方向（docs/phase7.md 附 2 红线 1）：
+# 本 crate 只依赖纯逻辑 crate `state-machine`（TrayState）+ `tray-icon`
+# + `windows`（仅用于非阻塞消息泵 PeekMessageW），
+# 绝不依赖 serial-com / input-hook / hid-translator。
+state-machine = { workspace = true }
+tray-icon     = { workspace = true }
+# 7.3 加：非阻塞泵（pump_once）。特性列表与 input-hook 完全一致（避免 windows 多版本重编）。
+windows       = { workspace = true, features = [
+  "Win32_Foundation",
+  "Win32_UI_Input_KeyboardAndMouse",
+  "Win32_UI_WindowsAndMessaging",
+  "Win32_System_Threading",
+] }
